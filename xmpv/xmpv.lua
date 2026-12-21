@@ -97,7 +97,6 @@ require 'xmpv-utils'
 require 'xmpv-likes'
 require 'xmpv-mark'
 require 'xmpv-stats'
-require 'xmpv-playlist'
 
 local start_time = 0
 
